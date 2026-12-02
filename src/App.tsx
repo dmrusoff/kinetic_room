@@ -538,7 +538,7 @@ const ApplicationPage = ({ onClose }: { onClose: () => void }) => {
 
 export default function App() {
   const [view, setView] = useState<'home' | 'calc' | 'application'>(() => {
-    if (window.location.pathname.startsWith('/calc') || window.location.hash === '#calc') {
+    if (window.location.pathname.startsWith('/kinetic-room/calc') || window.location.hash === '#calc') {
       return 'calc';
     }
     return 'home';
@@ -547,8 +547,10 @@ export default function App() {
 
   useEffect(() => {
     const handleHashChange = () => {
-      if (window.location.hash === '#calc' || window.location.pathname.startsWith('/calc')) {
+      if (window.location.hash === '#calc' || window.location.pathname.startsWith('/kinetic-room/calc')) {
         setView('calc');
+      } else {
+        setView('home');
       }
     };
     window.addEventListener('hashchange', handleHashChange);

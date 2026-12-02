@@ -18,8 +18,9 @@ export default defineConfig(({mode}) => {
     build: {
       rollupOptions: {
         input: {
-          main: path.resolve(__dirname, 'index.html'),
-          calc: path.resolve(__dirname, 'calc/index.html'),
+          home: path.resolve(__dirname, 'index.html'),
+          kineticRoom: path.resolve(__dirname, 'kinetic-room/index.html'),
+          kineticRoomCalc: path.resolve(__dirname, 'kinetic-room/calc/index.html'),
         },
       },
     },
